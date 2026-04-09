@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "dev-runtime-config-sync"
+version = "0.1.0"
+description = "A CLI utility that syncs and validates local development configuration against production environment settings to prevent deployment failures."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["python", "click", "pyyaml", "docker"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/{GITHUB_USERNAME}/dev-runtime-config-sync"
